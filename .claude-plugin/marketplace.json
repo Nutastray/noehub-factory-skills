@@ -9,11 +9,13 @@
     {
       "name": "noehub-factory-skills",
       "source": "./",
-      "description": "Staged, gated agent workflows — currently the technical-design pipeline.",
+      "description": "Staged, gated agent workflows — the technical-design pipeline and the adversarial-review robustness review.",
       "category": "engineering",
       "keywords": [
         "technical-design",
         "system-design",
+        "adversarial-review",
+        "red-team",
         "workflow"
       ]
     }

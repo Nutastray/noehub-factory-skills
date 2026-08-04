@@ -1,7 +1,7 @@
 {
   "name": "noehub-factory-skills",
   "version": "0.1.0",
-  "description": "Noehub factory skills — staged, gated agent workflows. Currently: technical-design, a requirements-to-design pipeline with validation gates, ADR-style technical selection, and clean-room review.",
+  "description": "Noehub factory skills — staged, gated agent workflows. Currently: technical-design, a requirements-to-design pipeline with validation gates, ADR-style technical selection, and clean-room review; adversarial-review, a mode-based robustness review that steelmans an artifact, attacks its load-bearing assumptions, and converts criticism into tests and fixes.",
   "author": {
     "name": "chenken"
   },
@@ -10,10 +10,13 @@
   "keywords": [
     "technical-design",
     "system-design",
+    "adversarial-review",
+    "red-team",
     "skills",
     "workflow"
   ],
   "skills": [
-    "./skills/technical-design"
+    "./skills/technical-design",
+    "./skills/adversarial-review"
   ]
 }

@@ -5,6 +5,7 @@ Agent skills following the [Agent Skills standard](https://agentskills.dev) (`SK
 ## Skills
 
 - **[technical-design](./skills/technical-design/SKILL.md)** — Build a technical design from product requirements through a staged, gated pipeline: Requirements → Scale → Entities → APIs → High-level Design → Deep Dive. Each stage produces one artifact and ends on a checkable gate; technical selections follow an ADR-style criteria-first protocol; a clean-room subagent reviews the finished design for requirement alignment.
+- **[adversarial-review](./skills/adversarial-review/SKILL.md)** — Adversarial review that exposes fragility in an artifact before reality does. Four modes match the artifact type (ideas, systems, documents, theories); a universal eight-step protocol steelmans the artifact, extracts load-bearing assumptions, hunts disconfirming evidence, and converts every criticism into a test, revision, or decision constraint.
 
 ## Install
 

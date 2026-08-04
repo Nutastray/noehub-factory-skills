@@ -1,0 +1,19 @@
+{
+  "name": "noehub-factory-skills",
+  "version": "0.1.0",
+  "description": "Noehub factory skills — staged, gated agent workflows. Currently: technical-design, a requirements-to-design pipeline with validation gates, ADR-style technical selection, and clean-room review.",
+  "author": {
+    "name": "chenken"
+  },
+  "repository": "https://github.com/Nutastray/noehub-factory-skills",
+  "license": "MIT",
+  "keywords": [
+    "technical-design",
+    "system-design",
+    "skills",
+    "workflow"
+  ],
+  "skills": [
+    "./skills/technical-design"
+  ]
+}

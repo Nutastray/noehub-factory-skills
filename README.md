@@ -4,8 +4,8 @@ Agent skills following the [Agent Skills standard](https://agentskills.dev) (`SK
 
 ## Skills
 
-- **[technical-design](./skills/technical-design/SKILL.md)** — Build a technical design from product requirements through a staged, gated pipeline: Requirements → Scale → Entities → APIs → High-level Design → Deep Dive. Each stage produces one artifact and ends on a checkable gate; technical selections follow an ADR-style criteria-first protocol; a clean-room subagent reviews the finished design for requirement alignment.
-- **[adversarial-review](./skills/adversarial-review/SKILL.md)** — Adversarial review that exposes fragility in an artifact before reality does. Four modes match the artifact type (ideas, systems, documents, theories); a universal eight-step protocol steelmans the artifact, extracts load-bearing assumptions, hunts disconfirming evidence, and converts every criticism into a test, revision, or decision constraint.
+- **[technical-design](./skills/technical-design/SKILL.md)** — Go from product requirements to a design you can defend: every architectural decision traces back to a requirement, technology choices are justified against explicit criteria rather than habit, and misalignment is caught in review before any code is written. Under the hood: a staged, gated pipeline (Requirements → Scale → Entities → APIs → High-level Design → Deep Dive) with ADR-style selection and a clean-room review pass.
+- **[adversarial-review](./skills/adversarial-review/SKILL.md)** — Learn how your idea, design, document, or theory fails before reality teaches you — and walk away with a plan, not a pile of criticism: every weakness comes with a severity, a failure mechanism, a test that would decide it, and a fix, ending in a robustness verdict for the decision at stake. Under the hood: four modes matched to the artifact type and a universal eight-step protocol, from steelman to update rule.
 
 ## Install
 

@@ -9,7 +9,7 @@
     {
       "name": "noehub-factory-skills",
       "source": "./",
-      "description": "Staged, gated agent workflows — the technical-design pipeline and the adversarial-review robustness review.",
+      "description": "Workflows that make engineering decisions defensible — requirement-traceable technical designs and adversarial reviews that expose failures before reality does.",
       "category": "engineering",
       "keywords": [
         "technical-design",

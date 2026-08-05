@@ -9,13 +9,15 @@
     {
       "name": "noehub-factory-skills",
       "source": "./",
-      "description": "Workflows that make engineering decisions defensible — requirement-traceable technical designs and adversarial reviews that expose failures before reality does.",
+      "description": "Workflows that make engineering and research decisions defensible — requirement-traceable technical designs, adversarial reviews that expose failures before reality does, and adversarial research-paper refereeing that catches data embellishment.",
       "category": "engineering",
       "keywords": [
         "technical-design",
         "system-design",
         "adversarial-review",
         "red-team",
+        "peer-review",
+        "research-paper",
         "workflow"
       ]
     }

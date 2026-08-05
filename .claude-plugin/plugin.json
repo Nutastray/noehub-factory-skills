@@ -1,7 +1,7 @@
 {
   "name": "noehub-factory-skills",
   "version": "0.1.0",
-  "description": "Noehub factory skills — workflows that make engineering decisions defensible. technical-design turns product requirements into a design where every decision traces back to a requirement and misalignment is caught before code is written; adversarial-review finds how an artifact fails before reality does, turning every weakness into a test, fix, or decision constraint.",
+  "description": "Noehub factory skills — workflows that make engineering and research decisions defensible. technical-design turns product requirements into a design where every decision traces back to a requirement and misalignment is caught before code is written; adversarial-review finds how an artifact fails before reality does, turning every weakness into a test, fix, or decision constraint; review-research-paper referees a paper adversarially, reading evidence before narrative and anchoring every finding to the source, to catch data embellishment and produce a comprehensive review report.",
   "author": {
     "name": "chenken"
   },
@@ -12,11 +12,14 @@
     "system-design",
     "adversarial-review",
     "red-team",
+    "peer-review",
+    "research-paper",
     "skills",
     "workflow"
   ],
   "skills": [
     "./skills/technical-design",
-    "./skills/adversarial-review"
+    "./skills/adversarial-review",
+    "./skills/review-research-paper"
   ]
 }
